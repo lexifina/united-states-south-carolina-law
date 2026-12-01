@@ -1,0 +1,17 @@
+{
+  "corpus": "us/south-carolina/acts",
+  "path": "united-states/south-carolina/acts",
+  "name": "South Carolina law: the constitution, the code, session laws, the administrative code, the register and court rules",
+  "label": "South Carolina law",
+  "language": "en",
+  "code": "SC",
+  "coverage": "7,585 dated versions of 39,132 files from 1979-04-13 to 2026-11-27: constitution 229 files; code 32,529 files; session laws 5,723 files, 1995-2026; administrative code 313 files; register 329 files, 1999-2026; court rules 9 files",
+  "history": "current-only",
+  "history_from": "1979-04-13",
+  "record_to": "2026-11-27",
+  "checked_on": "2026-12-01",
+  "in_force_trailer": "In-force",
+  "publisher": "South Carolina Legislative Council",
+  "future_branch": "future",
+  "record_note": "Publisher: South Carolina Legislative Council. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes."
+}

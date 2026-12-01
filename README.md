@@ -14,11 +14,11 @@ The statute law of South Carolina as a git repository: one file per section, com
 | Folder | Act | Versions | History |
 | --- | --- | ---: | --- |
 | `constitution/` | Constitution of the State of South Carolina (1895, as amended; unannotated) | 1 | Oldest version available |
-| `title-16-ch-01/` ... | Code of Laws Title 16, Crimes and Offenses (every chapter) | 1 each | Oldest version available |
-| `title-33-ch-01/` ... | Title 33 chapters 1 to 20 (corporations) | 1 each | Oldest version available |
-| `title-27-ch-01/` ... | Title 27 chapters 1 to 8 (property and conveyances) | 1 each | Oldest version available |
-| `title-1-ch-01/` ... `title-63-ch-..` | Every other chapter of Titles 1 to 63 (1,260 chapters, added 3 November 2026) | 1 each | Oldest version available |
-| `regulation-ch-001/` ... `regulation-ch-139/` | South Carolina Code of Regulations, 94 of 107 listed chapters | 1 each | Oldest version available |
+| `code/title-16-ch-01/` ... | Code of Laws Title 16, Crimes and Offenses (every chapter) | 1 each | Oldest version available |
+| `code/title-33-ch-01/` ... | Title 33 chapters 1 to 20 (corporations) | 1 each | Oldest version available |
+| `code/title-27-ch-01/` ... | Title 27 chapters 1 to 8 (property and conveyances) | 1 each | Oldest version available |
+| `code/title-1-ch-01/` ... `title-63-ch-..` | Every other chapter of Titles 1 to 63 (1,260 chapters, added 3 November 2026) | 1 each | Oldest version available |
+| `administrative-code/regulation-ch-001/` ... `administrative-code/regulation-ch-139/` | South Carolina Code of Regulations, 94 of 107 listed chapters | 1 each | Oldest version available |
 
 This repository holds the Constitution, every Code of Laws chapter that has sections, and 94 Code of Regulations chapters. Regulation chapters 30, 69 and 79 are held because their official PDFs contain pages without a text layer. Chapters 3, 23, 45, 50, 83, 104, 112, 125, 132 and 133 are held because their PDFs give no chapter-specific effective or amendment date. Since 2026-11-30 it also holds Session Acts from 1995 (`session-laws/`), regulations (`administrative-code/`) and the State Register (`register/`); earlier editions of the Code remain outside this record.
 
